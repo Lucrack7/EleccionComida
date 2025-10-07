@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué comer hoy? - Ruleta de Comidas</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" type="image/png" href="https://c0.klipartz.com/pngpicture/944/831/gratis-png-icono-de-tenedor-y-cuchillo-iconos-de-computadora-comida-almuerzo-comida-thumbnail.png">
+</head>
+<body>
+    <header>
+        <h1>🍽️ ¿Qué comer hoy?</h1>
+        <p class="subtitle">¡Deja que la ruleta decida tu almuerzo!</p>
+    </header>
+
+    <main>
+        <div class="wheel-container">
+            <div class="pointer"></div>
+            <div class="wheel" id="wheel"></div>
+        </div>
+
+        <button class="spin-button" id="spinButton">GIRAR LA RULETA</button>
+
+        <div class="controls">
+            <button class="reset-button" id="resetButton">Reiniciar Ruleta</button>
+        </div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="result-label">La decisión de hoy para el almuerzo:</div>
+            <div class="result-text" id="resultText"></div>
+            <button class="recipe-button" id="recipeButton" style="display: none;">Ver Receta</button>
+            <div class="recipe-container" id="recipeContainer">
+                <div class="recipe-title" id="recipeTitle"></div>
+                <div class="recipe-section">
+                    <div class="recipe-section-title">Ingredientes:</div>
+                    <ul class="recipe-list" id="recipeIngredients"></ul>
+                </div>
+                <div class="recipe-section">
+                    <div class="recipe-section-title">Instrucciones:</div>
+                    <ol class="recipe-steps" id="recipeSteps"></ol>
+                </div>
+            </div>
+        </div>
+        <script src="js/index.js"></script>
+    </main>
+
+</body>
+</html>
